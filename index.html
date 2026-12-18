@@ -48,7 +48,7 @@
   #menu .hero p{margin:10px 0 0; color:var(--ink-soft); font-size:.95rem; line-height:1.5;}
   #menu .hero p.hero-lede{margin-top:8px; font-size:.92rem; color:var(--ink); line-height:1.5;}
   #menu .hero p + p.hero-lede{margin-top:8px;}
-  #menu .hero p.hero-lede + p{margin-top:16px; font-size:.78rem; text-transform:uppercase; letter-spacing:.04em; color:var(--violet-deep); font-weight:700;}
+  #menu .hero p.hero-lede + p, #menu .hero p.hero-sub{margin-top:16px; font-size:.78rem; text-transform:uppercase; letter-spacing:.04em; color:var(--violet-deep); font-weight:700;}
 
   .choice-card{
     display:flex; align-items:center; gap:16px; width:100%; text-align:left;
@@ -359,7 +359,11 @@
     <div class="hero">
       <h1>VRUPI in Aktion</h1>
       <p class="hero-lede">VRUPI ist ein VR-Klassenzimmer zum Training von Lehramtsstudierenden – mit KI-gesteuerten Schüler:innen-Avataren.</p>
-      <p>Verfügbare Einblicke:</p>
+      <div style="margin-top:14px; font-size:.82rem; line-height:1.5; color:var(--ink-soft); padding:14px 16px; border:1px solid var(--line); border-radius:var(--radius); background:var(--white);">
+        <p style="margin:0 0 10px; font-size:inherit; color:inherit;">VRUPI entstand in einer frühen Projektphase auf Basis des VR-Systems Teach-R der Universität Potsdam (Teach-R, AGPL v3; Wiepke et al. 2019; Wiepke et al. 2021), einschließlich der an der RWTH Aachen entwickelten Erweiterungen zur Erfassung und Auswertung von Blickdaten (Heinemann et al. 2022).</p>
+        <p style="margin:0; font-size:inherit; color:inherit;">VRUPI wird inzwischen als Neuentwicklung ohne die Verwendung von Teach-R weitergeführt.</p>
+      </div>
+      <p class="hero-sub">Verfügbare Einblicke:</p>
     </div>
 
     <button class="choice-card" onclick="showScreen('video')" aria-label="Demo-Video ansehen">
@@ -396,10 +400,8 @@
     </div>
     <a href="poster.pdf" download="VRUPI_Poster_TURN26.pdf" class="menu-link" style="width:100%; justify-content:center; box-sizing:border-box;">⬇ Poster als PDF herunterladen</a>
 
-    <div class="rd-section-label" style="margin-top:22px;">Grundlage &amp; Quellen</div>
+    <div class="rd-section-label" style="margin-top:22px;">Quellen</div>
     <div style="font-size:.82rem; line-height:1.5; color:var(--ink-soft); padding:14px 16px; border:1px solid var(--line); border-radius:var(--radius); background:var(--white);">
-      <p style="margin:0 0 10px;">VRUPI entstand in einer frühen Projektphase auf Basis des VR-Systems Teach-R der Universität Potsdam (Teach-R, AGPL v3; Wiepke et al. 2019; Wiepke et al. 2021), einschließlich der an der RWTH Aachen entwickelten Erweiterungen zur Erfassung und Auswertung von Blickdaten (Heinemann et al. 2022).</p>
-      <p style="margin:0 0 10px;">VRUPI wird inzwischen als Neuentwicklung ohne die Verwendung von Teach-R weitergeführt.</p>
       <ul style="margin:0; padding-left:18px;">
         <li style="margin-bottom:6px;">Wiepke, A., Richter, E., Zender, R. &amp; Richter, D. (2019). Einsatz von Virtual Reality zum Aufbau von Klassenmanagement-Kompetenzen im Lehramtsstudium. In N. Pinkwart &amp; J. Konert (Hrsg.), <em>DELFI 2019</em> (S. 133–144). Bonn: Gesellschaft für Informatik. <a href="https://doi.org/10.18420/delfi2019_319" target="_blank" rel="noopener">https://doi.org/10.18420/delfi2019_319</a></li>
         <li style="margin-bottom:6px;">Wiepke, A., Heinemann, B., Lucke, U. &amp; Schroeder, U. (2021). Jenseits des eigenen Klassenzimmers: Perspektiven &amp; Weiterentwicklungen des VR-Classrooms. In A. Kienle, A. Harrer, J. M. Haake &amp; A. Lingnau (Hrsg.), <em>DELFI 2021</em> (S. 331–336). Bonn: Gesellschaft für Informatik.</li>
